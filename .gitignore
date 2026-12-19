@@ -1,0 +1,9 @@
+/vendor/
+composer.lock
+.env
+*.p12
+*.pfx
+*.pem
+*.cer
+.DS_Store
+Thumbs.db

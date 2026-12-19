@@ -1,0 +1,26 @@
+{
+    "name": "danishb01/php-cdac-esign",
+    "description": "Framework-agnostic PHP eSign 2.1 (C-DAC e-Hastakshar / NIC eSign Gateway) library for Laravel, CodeIgniter, and plain PHP.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ext-openssl": "*",
+        "ext-dom": "*",
+        "ext-hash": "*",
+        "robrichards/xmlseclibs": "^3.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "UniversalESign\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "UniversalESign\\Laravel\\ESignServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable"
+}
